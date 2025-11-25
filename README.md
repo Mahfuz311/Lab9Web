@@ -20,7 +20,7 @@ Untuk menjalankan MySQL Server dari menu XAMPP Control panel.
 
 ### Buat folder baru dengan nama ```lab9_php_modular``` pada docroot webserver ```(htdocs)```
 
-Akses direktory tersebut pada web server dengan mengakses URL: http://localhost/lab9_php_modular/about.php
+Akses direktory tersebut pada web server dengan mengakses URL: http://localhost/lab9_php_modular/
 
 Outputnya:
 
@@ -162,8 +162,12 @@ Nama tabel: **data_barang**
 
 ## ▶️ Cara Menjalankan Project
 
-1. Jalankan melalui browser:
+**Jalankan melalui browser:**
 
-http://localhost/project/index.php?page=user/list
+http://localhost/project_modular_lab8/index.php?page=user/list
+
+**Outputnya:**
+
+<img src="https://github.com/Mahfuz311/Lab9Web/blob/50ae4424076788bfa9c79c14c115aaf14246c06e/lab9_php_modular/Screenshot/8.%20output.png" width="800">
 
 ---
